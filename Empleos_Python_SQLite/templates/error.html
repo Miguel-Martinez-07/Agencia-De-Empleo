@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<div class="empty error-page"><div>{{ code }}</div><h1>{{ 'Acceso restringido' if code==403 else 'Página no encontrada' }}</h1><p>{{ message }}</p><a class="btn primary" href="{{ url_for('home') }}">Volver al inicio</a></div>{% endblock %}
